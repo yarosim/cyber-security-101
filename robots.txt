@@ -1,3 +1,4 @@
 User-agent: *
+Allow: /
 
 Sitemap: https://yarosim.github.io/cyber-security-101/sitemap.xml
